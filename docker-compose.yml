@@ -76,7 +76,7 @@ services:
       MAIL_HOST: mailpit
       MAIL_PORT: 1025
       MAIL_FROM: ${MAIL_FROM:-jobtrackr@localhost}
-      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      JWT_SECRET: ${JWT_SECRET:-}   # required: the app refuses to start without a 32+ byte secret
       JOBTRACKR_COOKIE_SECURE: ${JOBTRACKR_COOKIE_SECURE:-false}
       JOBTRACKR_EMAIL_ENABLED: ${JOBTRACKR_EMAIL_ENABLED:-true}
       JOBTRACKR_CHAT_PROVIDER: ${JOBTRACKR_CHAT_PROVIDER:-none}
