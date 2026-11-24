@@ -15,6 +15,11 @@ spring:
     host: ${MAIL_HOST:localhost}
     port: ${MAIL_PORT:25}
 
+# Behind a reverse proxy / load balancer: trust X-Forwarded-* from private networks so the real client IP
+# (used for per-IP login rate limiting) and https scheme are seen, instead of the proxy's.
+server:
+  forward-headers-strategy: native
+
 logging:
   structured:
     format:
