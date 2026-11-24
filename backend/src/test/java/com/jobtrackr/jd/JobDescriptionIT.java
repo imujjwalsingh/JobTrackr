@@ -40,7 +40,7 @@ class JobDescriptionIT extends AbstractIntegrationTest {
         mockMvc.perform(as(token, get("/api/v1/job-descriptions/" + id)))
                 .andExpect(jsonPath("$.roleTitle").value("Senior Backend Engineer"))
                 .andExpect(jsonPath("$.minYearsExperience").value(3))
-                .andExpect(jsonPath("$.extractedBy").value("rule-based"))
+                .andExpect(jsonPath("$.extractedBy").value(com.jobtrackr.support.ScriptedLlmConfiguration.NAME))
                 .andExpect(jsonPath("$.requirements[?(@.category == 'SKILL' && @.priority == 'REQUIRED')].skill",
                         hasItems("Java", "Spring Boot", "Kafka")))
                 .andExpect(jsonPath("$.requirements[?(@.category == 'SKILL' && @.priority == 'NICE_TO_HAVE')].skill",

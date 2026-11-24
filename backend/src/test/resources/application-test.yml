@@ -13,6 +13,11 @@ jobtrackr:
       secure: false
   outbox:
     poll-interval-ms: 200
+  # Tests use lexical hashing embeddings, whose cosine scale differs from real models: with these
+  # thresholds closely related bullets land in WEAK, which exercises the rewrite path deterministically.
+  matcher:
+    strong-similarity: 0.95
+    weak-similarity: 0.20
   rate-limit:
     policies:
       ai:

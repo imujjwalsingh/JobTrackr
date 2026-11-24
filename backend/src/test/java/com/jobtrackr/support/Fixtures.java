@@ -27,6 +27,22 @@ public final class Fixtures {
             - Familiarity with Redis caching
             """;
 
+    /** A JD whose responsibilities closely mirror three bullets of the sample resume. */
+    public static final String MATCH_JD_TEXT = """
+            Backend Engineer, Payments
+            Location: Remote
+
+            Responsibilities
+            - Build REST APIs in Java and Spring Boot for payment systems serving millions of requests
+            - Write integration tests with JUnit and Mockito to keep coverage high
+            - Publish order events to Kafka for downstream services
+
+            Requirements
+            - Java, Spring Boot, Kafka and PostgreSQL
+            - Experience deploying to AWS
+            - Kubernetes
+            """;
+
     private Fixtures() {
     }
 
