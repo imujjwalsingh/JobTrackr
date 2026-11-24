@@ -1,0 +1,203 @@
+# Canonical|alias|alias...
+# Matching is case-insensitive and respects word boundaries ("Java" does not match "JavaScript").
+# A leading "=" makes that name case-sensitive, for words that are also plain English ("Go", "React", "Spring").
+
+# ---- Languages ----
+Java
+=Go|golang
+Python
+JavaScript|js|ecmascript
+TypeScript
+Kotlin
+Scala
+=C
+C++|cpp
+C#|csharp|c sharp
+=Rust
+=Ruby
+PHP
+=Swift
+Objective-C
+=SQL
+Bash|shell scripting|shell script
+Groovy
+Perl
+Dart
+Elixir
+Haskell
+Clojure
+MATLAB
+
+# ---- Java / backend ecosystem ----
+Spring Boot|springboot|spring-boot
+Spring Framework|=Spring|spring core
+Spring MVC
+Spring Cloud
+Spring Security
+Spring Data JPA|spring data
+Spring Batch
+Spring WebFlux|webflux
+Spring AI
+Hibernate
+JPA|java persistence api
+JDBC
+Maven
+Gradle
+JUnit|junit5|junit 5
+Mockito
+Testcontainers
+Lombok
+MapStruct
+Micronaut
+Quarkus
+Jakarta EE|java ee|j2ee
+Servlets|servlet
+Tomcat
+Netty
+Feign|openfeign|feign client
+Resilience4j
+Eureka
+JVM
+Multithreading|multi-threading|concurrency|concurrent programming
+Design Patterns|design pattern
+Microservices|microservice|micro-services|micro services
+=REST|restful|rest api|rest apis|restful api|restful apis
+GraphQL
+gRPC
+=SOAP
+WebSockets|websocket
+OAuth|oauth2|oauth 2.0
+JWT|json web token|json web tokens
+OpenAPI|swagger
+System Design|systems design
+Data Structures|data structures and algorithms|dsa
+OOP|object-oriented programming|object oriented programming|object-oriented design
+Node.js|nodejs|=Node
+Express.js|expressjs
+Django
+Flask
+FastAPI
+.NET|dotnet|asp.net
+Ruby on Rails|=Rails
+
+# ---- Data stores & messaging ----
+PostgreSQL|postgres|postgre
+MySQL
+Oracle Database|=Oracle|oracle db
+SQL Server|mssql|microsoft sql server
+MongoDB|mongo
+Redis
+Cassandra
+DynamoDB
+Elasticsearch|elastic search
+OpenSearch
+Neo4j
+SQLite
+MariaDB
+pgvector
+NoSQL
+Kafka|apache kafka|kafka streams
+RabbitMQ
+ActiveMQ
+Amazon SQS|sqs
+Amazon SNS|sns
+=Spark|apache spark|pyspark
+Hadoop
+Flink|apache flink
+Airflow|apache airflow
+Snowflake
+BigQuery
+Databricks
+=dbt
+ETL
+Data Warehousing|data warehouse
+Flyway
+Liquibase
+
+# ---- Cloud, DevOps, observability ----
+AWS|amazon web services
+Azure|microsoft azure
+GCP|google cloud|google cloud platform
+EC2|amazon ec2
+S3|amazon s3
+AWS Lambda
+ECS|amazon ecs
+EKS|amazon eks
+RDS|amazon rds
+CloudFormation
+CloudWatch
+=IAM
+Docker
+Kubernetes|k8s
+Helm
+Terraform
+Ansible
+Jenkins
+GitHub Actions
+GitLab CI|gitlab ci/cd
+CI/CD|ci cd|continuous integration|continuous delivery|continuous deployment
+Git
+GitHub
+GitLab
+Bitbucket
+Linux|unix
+Nginx
+Prometheus
+Grafana
+Splunk
+Datadog
+New Relic
+OpenTelemetry
+ELK Stack|elk|kibana|logstash
+Jira
+Confluence
+Agile|agile methodologies|agile methodology
+Scrum
+TDD|test-driven development|test driven development
+Unit Testing|unit tests|unit test
+Integration Testing|integration tests|integration test
+Selenium
+Postman
+SonarQube
+Load Balancing|load balancer|load balancers
+Distributed Systems|distributed system
+Event-Driven Architecture|event-driven|event driven
+Message Queues|message queue|message broker|message brokers
+Caching|cache
+Performance Tuning|performance optimization|performance optimisation
+
+# ---- Frontend ----
+=React|react.js|reactjs
+React Native
+Angular|angularjs
+Vue.js|vuejs|=Vue
+Next.js|nextjs
+HTML|html5
+CSS|css3
+Tailwind CSS|tailwind
+Redux
+jQuery
+Webpack
+=Vite
+
+# ---- AI / ML ----
+Machine Learning|=ML
+Deep Learning
+NLP|natural language processing
+LLM|llms|large language model|large language models
+RAG|retrieval-augmented generation|retrieval augmented generation
+Embeddings|vector embeddings
+Vector Databases|vector database|vector db
+PyTorch
+TensorFlow
+scikit-learn|sklearn
+Pandas
+NumPy
+LangChain
+OpenAI API
+Prompt Engineering
+
+# ---- Mobile ----
+Android
+iOS
+Flutter
