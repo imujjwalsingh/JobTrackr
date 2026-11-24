@@ -1,0 +1,28 @@
+spring:
+  ai:
+    model:
+      # No external AI calls in tests: rule-based JD extraction + deterministic hashing embeddings.
+      chat: none
+      embedding: none
+
+jobtrackr:
+  security:
+    jwt:
+      secret: integration-test-secret-integration-test-secret
+    refresh-cookie:
+      secure: false
+  outbox:
+    poll-interval-ms: 200
+  rate-limit:
+    policies:
+      ai:
+        limit: 1000
+        window: 1m
+      login:
+        limit: 1000
+        window: 1m
+
+logging:
+  level:
+    com.jobtrackr: INFO
+    org.apache.kafka: WARN
