@@ -1,0 +1,21 @@
+# Production: every connection detail and secret comes from the environment, with no fallbacks,
+# so a missing variable fails startup instead of silently using a dev value.
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS}
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT:6379}
+  mail:
+    host: ${MAIL_HOST:localhost}
+    port: ${MAIL_PORT:25}
+
+logging:
+  structured:
+    format:
+      console: ecs

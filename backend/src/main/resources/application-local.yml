@@ -1,0 +1,26 @@
+# Local development against `docker compose up -d`. Dev-only defaults; nothing here is a real secret.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/jobtrackr}
+    username: ${DB_USERNAME:jobtrackr}
+    password: ${DB_PASSWORD:jobtrackr}
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+  mail:
+    host: ${MAIL_HOST:localhost}
+    port: ${MAIL_PORT:1025}
+
+jobtrackr:
+  security:
+    jwt:
+      secret: ${JWT_SECRET:local-dev-secret-do-not-use-in-prod-0123456789}
+    refresh-cookie:
+      secure: ${JOBTRACKR_COOKIE_SECURE:false}
+
+logging:
+  level:
+    com.jobtrackr: DEBUG

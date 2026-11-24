@@ -1,0 +1,24 @@
+# Build output
+target/
+build/
+dist/
+node_modules/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# Local secrets and env
+.env
+*.local
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
