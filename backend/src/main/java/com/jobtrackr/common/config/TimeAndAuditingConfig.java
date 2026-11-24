@@ -1,0 +1,28 @@
+package com.jobtrackr.common.config;
+
+import java.time.Clock;
+import java.time.Instant;
+import java.util.Optional;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.data.auditing.DateTimeProvider;
+import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
+
+/**
+ * All "now" lookups go through one {@link Clock} bean, so tests can pin time (e.g. "applied 8 days ago")
+ * without sleeping or mocking static methods.
+ */
+@Configuration(proxyBeanMethods = false)
+@EnableJpaAuditing(dateTimeProviderRef = "auditingDateTimeProvider")
+public class TimeAndAuditingConfig {
+
+    @Bean
+    Clock clock() {
+        return Clock.systemUTC();
+    }
+
+    @Bean
+    DateTimeProvider auditingDateTimeProvider(Clock clock) {
+        return () -> Optional.of(Instant.now(clock));
+    }
+}
