@@ -1,6 +1,7 @@
 package com.jobtrackr.tracker.service;
 
 import com.jobtrackr.jd.service.JobDescriptionService;
+import com.jobtrackr.resume.service.ResumeService;
 import java.util.UUID;
 import org.springframework.stereotype.Component;
 
@@ -12,9 +13,11 @@ import org.springframework.stereotype.Component;
 public class LinkedResourceGuard {
 
     private final JobDescriptionService jobDescriptions;
+    private final ResumeService resumes;
 
-    public LinkedResourceGuard(JobDescriptionService jobDescriptions) {
+    public LinkedResourceGuard(JobDescriptionService jobDescriptions, ResumeService resumes) {
         this.jobDescriptions = jobDescriptions;
+        this.resumes = resumes;
     }
 
     public void assertJobDescriptionOwned(UUID userId, UUID jobDescriptionId) {
@@ -22,6 +25,6 @@ public class LinkedResourceGuard {
     }
 
     public void assertResumeVersionOwned(UUID userId, UUID resumeVersionId) {
-        // wired to the resume module in the resume upload commit
+        resumes.assertVersionOwned(userId, resumeVersionId);
     }
 }

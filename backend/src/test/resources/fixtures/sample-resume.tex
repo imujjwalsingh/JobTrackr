@@ -1,0 +1,77 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+
+% Macros in the style of popular one-page resume templates.
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge Alex Doe} \\ \vspace{1pt}
+    \small +91-90000-00000 $|$ \href{mailto:alex@example.com}{alex@example.com} $|$
+    \href{https://github.com/alexdoe}{github.com/alexdoe}
+\end{center}
+
+\section{Summary}
+Backend engineer with 1 year of experience building Java microservices and event-driven systems. % draft
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Acme Fintech}{Jul 2025 -- Present}
+      {Associate Software Engineer}{Bengaluru, India}
+      \resumeItemListStart
+        \resumeItem{Built REST APIs in \textbf{Java} and Spring Boot for a payments ledger serving 2M requests per day}
+        \resumeItem{Wrote integration tests with JUnit and Mockito, raising coverage from 45\% to 80\%}
+        \resumeItem{Worked on services that publish order events to Kafka}
+        % \resumeItem{An old bullet that is commented out}
+        \resumeItem{Fixed production issues and improved slow SQL queries in PostgreSQL}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{URL Shortener} $|$ \emph{Spring Boot, Redis, Docker}}{2026}
+          \resumeItemListStart
+            \resumeItem{Created a URL shortener with Redis caching and per-user rate limiting}
+            \resumeItem{Containerized the services with Docker Compose for local development}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, SQL, JavaScript} \\
+     \textbf{Frameworks}{: Spring Boot, Hibernate, JUnit, Mockito} \\
+     \textbf{Tools}{: Kafka, Redis, PostgreSQL, Docker, Git, AWS}
+    }}
+ \end{itemize}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {State Institute of Technology}{2021 -- 2025}
+      {B.Tech in Computer Science}{India}
+  \resumeSubHeadingListEnd
+
+\end{document}

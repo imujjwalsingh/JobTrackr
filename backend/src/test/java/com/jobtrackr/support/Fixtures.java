@@ -1,5 +1,10 @@
 package com.jobtrackr.support;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
+
 /** Sample inputs shared by unit and integration tests. */
 public final class Fixtures {
 
@@ -23,5 +28,14 @@ public final class Fixtures {
             """;
 
     private Fixtures() {
+    }
+
+    /** One-page LaTeX resume in the \resumeItem macro style (src/test/resources/fixtures/sample-resume.tex). */
+    public static String sampleResume() {
+        try (InputStream in = Fixtures.class.getResourceAsStream("/fixtures/sample-resume.tex")) {
+            return new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 }
